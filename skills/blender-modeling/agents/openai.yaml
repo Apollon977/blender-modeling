@@ -1,0 +1,4 @@
+interface:
+  display_name: "Моделирование в Blender"
+  short_description: "Персонажи, предметы и проверка 3D-моделей в Blender"
+  default_prompt: "Используй $blender-modeling, чтобы создать в Blender настольную лампу, сохранить .blend и показать модель с разных сторон."
