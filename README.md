@@ -2,6 +2,8 @@
 
 An agent skill for building Blender models from references and checking the result from multiple angles. The workflow and examples are written in Russian.
 
+[Открыть в каталоге skills.sh](https://www.skills.sh/apollon977/blender-modeling/blender-modeling)
+
 ## Установка
 
 Для Codex во всех проектах текущего пользователя выполните команду
