@@ -18,17 +18,22 @@ A post-mission render of the helicopter. The close-ups show wear around the cock
 
 [Cockpit entrance](gallery/little-bird/cabin.png) · [Center console](gallery/little-bird/console.png) · [Rear fuselage](gallery/little-bird/aft.png)
 
-### Tracer · Version 5
+### Tracer
 
-Overwatch fan art. The full-body render shows the silhouette, while the portraits show the face with and without goggles.
+Overwatch fan art. The front and rear views show the jacket, harness, and chronal accelerator. The portraits show the face with and without goggles.
 
 <p>
-  <a href="gallery/tracer/full.png"><img src="gallery/tracer/full.png" width="27%" alt="Full-body render of Tracer"></a>
-  <a href="gallery/tracer/portrait.png"><img src="gallery/tracer/portrait.png" width="33%" alt="Tracer wearing orange goggles"></a>
-  <a href="gallery/tracer/face.png"><img src="gallery/tracer/face.png" width="34%" alt="Front view of Tracer without goggles"></a>
+  <a href="gallery/tracer/full.png"><img src="gallery/tracer/full.png" width="49%" alt="Full-body view of Tracer from the front"></a>
+  <a href="gallery/tracer/rear.png"><img src="gallery/tracer/rear.png" width="49%" alt="Full-body view of Tracer from behind, showing the harness and chronal accelerator"></a>
 </p>
 
-[Three-quarter portrait](gallery/tracer/turn.png) · [All Tracer renders](gallery/tracer)
+<p>
+  <a href="gallery/tracer/portrait.png"><img src="gallery/tracer/portrait.png" width="31%" alt="Tracer wearing orange goggles"></a>
+  <a href="gallery/tracer/face.png"><img src="gallery/tracer/face.png" width="33%" alt="Front view of Tracer without goggles"></a>
+  <a href="gallery/tracer/turn.png"><img src="gallery/tracer/turn.png" width="33%" alt="Three-quarter portrait of Tracer without goggles"></a>
+</p>
+
+[All Tracer renders](gallery/tracer)
 
 ## Installation
 
