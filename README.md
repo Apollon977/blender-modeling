@@ -1,62 +1,62 @@
 # Blender Modeling
 
-An agent skill for building Blender models from references and checking the result from multiple angles. The workflow and examples are written in Russian.
+An agent skill for building 3D models in Blender from reference images. It guides the agent through modeling, rendering, and visual checks, including silhouette comparisons and a second look at the saved scene. The skill instructions and reference guides are in Russian.
 
-[Открыть в каталоге skills.sh](https://www.skills.sh/apollon977/blender-modeling/blender-modeling)
+[View on skills.sh](https://www.skills.sh/apollon977/blender-modeling/blender-modeling) · [Installation](#installation) · [Example prompt](#example-prompt) · [Gallery](#gallery)
 
-[Установка](#установка) · [Пример для Codex](#пример-для-codex)
+## Gallery
 
-## Галерея
+### AH-6M Little Bird · Aircraft 347
 
-### AH-6M Little Bird · борт 347
+A post-mission render of the helicopter. The close-ups show wear around the cockpit entrance, the windshield framing, and the instrument panel.
 
-Вертолёт после вылета. На крупных планах видны следы эксплуатации на обшивке, остекление и приборы кабины.
+[![AH-6M Little Bird in a front three-quarter view](gallery/little-bird/hero.png)](gallery/little-bird/hero.png)
 
-[![AH-6M Little Bird после вылета, вид в три четверти](gallery/little-bird/hero.png)](gallery/little-bird/hero.png)
+| Front view                                                                                       | Cockpit                                                                                                 | Landing gear and mounts                                                                          |
+| ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| [![Windshield and nose](gallery/little-bird/windshield.png)](gallery/little-bird/windshield.png) | [![Instrument panel and flight controls](gallery/little-bird/panel.png)](gallery/little-bird/panel.png) | [![Landing skid and external mount](gallery/little-bird/gear.png)](gallery/little-bird/gear.png) |
 
-| Вид спереди                                                                                                 | Кабина                                                                                             | Шасси и подвеска                                                                                   |
-| ----------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| [![Лобовое стекло и носовая часть](gallery/little-bird/windshield.png)](gallery/little-bird/windshield.png) | [![Приборная панель с места пилота](gallery/little-bird/panel.png)](gallery/little-bird/panel.png) | [![Полозья и подвеска крупным планом](gallery/little-bird/gear.png)](gallery/little-bird/gear.png) |
+[Cockpit entrance](gallery/little-bird/cabin.png) · [Center console](gallery/little-bird/console.png) · [Rear fuselage](gallery/little-bird/aft.png)
 
-[Порог кабины](gallery/little-bird/cabin.png) · [Центральная консоль](gallery/little-bird/console.png) · [Хвостовая часть](gallery/little-bird/aft.png)
+### Tracer · Version 5
 
-### Трейсер · версия 5
-
-Фан-арт по мотивам Overwatch. Общий силуэт, портрет в очках и два ракурса лица без очков.
+Overwatch fan art. The full-body render shows the silhouette, while the portraits show the face with and without goggles.
 
 <p>
-  <a href="gallery/tracer/full.png"><img src="gallery/tracer/full.png" width="27%" alt="Трейсер в полный рост"></a>
-  <a href="gallery/tracer/portrait.png"><img src="gallery/tracer/portrait.png" width="33%" alt="Трейсер в очках"></a>
-  <a href="gallery/tracer/face.png"><img src="gallery/tracer/face.png" width="34%" alt="Лицо Трейсер без очков, вид спереди"></a>
+  <a href="gallery/tracer/full.png"><img src="gallery/tracer/full.png" width="27%" alt="Full-body render of Tracer"></a>
+  <a href="gallery/tracer/portrait.png"><img src="gallery/tracer/portrait.png" width="33%" alt="Tracer wearing orange goggles"></a>
+  <a href="gallery/tracer/face.png"><img src="gallery/tracer/face.png" width="34%" alt="Front view of Tracer without goggles"></a>
 </p>
 
-[Лицо в три четверти](gallery/tracer/turn.png) · [Все рендеры Трейсер](gallery/tracer)
+[Three-quarter portrait](gallery/tracer/turn.png) · [All Tracer renders](gallery/tracer)
 
-## Установка
+## Installation
 
-Для Codex во всех проектах текущего пользователя выполните команду
+Install Node.js to run `npx`. The agent needs access to Blender and permission to run it from the command line. The optional blind comparison script requires Node.js 22 or later.
+
+To install the skill for Codex across all your projects, run
 
 ```bash
 npx skills add Apollon977/blender-modeling --skill blender-modeling -a codex -g
 ```
 
-Чтобы выбрать другой агент и место установки, запустите
+To choose a different agent or installation location, run
 
 ```bash
 npx skills add Apollon977/blender-modeling
 ```
 
-Для установки через npx нужен Node.js. Для моделирования агенту нужен доступ к установленному Blender и возможность запускать его из командной строки. Для скрипта слепого сравнения нужен Node.js 22 или новее.
+## Example prompt
 
-## Пример для Codex
+Attach reference photos in Codex and try this prompt.
 
-> $blender-modeling Создай по приложенным фото настольную лампу в Blender. Сверь форму плафона и зазоры между частями с фотографиями. Сохрани .blend, открой его заново и покажи вид спереди, сбоку и в три четверти.
+> $blender-modeling Model the desk lamp in the attached photos. Match the shape of the shade and the gaps between the parts. Save the Blender scene, reopen the .blend file, and render front, side, and three-quarter views.
 
-## Что входит
+## What's included
 
-- [Планирование по референсам](skills/blender-modeling/references/reference-planning.md), [построение формы](skills/blender-modeling/references/modeling.md) и [материалы](skills/blender-modeling/references/materials.md).
-- [Персонажи](skills/blender-modeling/references/characters.md), [рельеф](skills/blender-modeling/references/terrain.md), [жидкости и эффекты](skills/blender-modeling/references/fluids-fx.md).
-- [Визуальная проверка](skills/blender-modeling/references/visual-review.md) с сопоставлением силуэтов и [слепое сравнение](skills/blender-modeling/references/independent-review.md) двух вариантов.
-- [Подготовка игровых моделей](skills/blender-modeling/references/game-pipeline.md), уровни детализации и проверка импорта.
+- [Reference planning](skills/blender-modeling/references/reference-planning.md), [modeling](skills/blender-modeling/references/modeling.md), and [materials](skills/blender-modeling/references/materials.md)
+- [Characters](skills/blender-modeling/references/characters.md), [terrain](skills/blender-modeling/references/terrain.md), and [fluids and effects](skills/blender-modeling/references/fluids-fx.md)
+- [Visual review and silhouette comparisons](skills/blender-modeling/references/visual-review.md) and [blind A/B testing](skills/blender-modeling/references/independent-review.md)
+- [Game assets](skills/blender-modeling/references/game-pipeline.md), including levels of detail and import checks in the target engine
 
-Откройте [SKILL.md](skills/blender-modeling/SKILL.md), чтобы ознакомиться с полным процессом. Если агент не поддерживает независимые сессии, используйте обычную визуальную проверку.
+Read [SKILL.md](skills/blender-modeling/SKILL.md) for the full workflow. If your agent cannot start independent review sessions, use the visual review guide to compare the renders against your references.
